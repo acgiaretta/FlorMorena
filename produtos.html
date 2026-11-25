@@ -1,20 +1,39 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Flor Morena</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/style-produtos.css">
-    <title>Produtos | Flor Morena</title>
 </head>
+
 <body>
     <header>
-        <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="produtos.html" class="ativo">Produtos</a>
-            <a href="sobre.html">Sobre</a>
-            <a href="contato.html">Contato</a>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -148,11 +167,15 @@
                 <a href="https://www.instagram.com/flormorena_lins" target="_blank" rel="noopener noreferrer">
                     <img src="assets/instagram.png" alt="Instagram">
                 </a>
-               <a href="https://wa.me/5514998982320" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5514998982320" target="_blank" rel="noopener noreferrer">
                     <img src="assets/whatsapp.png" alt="WhatsApp">
                 </a>
             </div>
         </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
