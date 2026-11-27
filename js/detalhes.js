@@ -15,7 +15,33 @@ function montarDetalhe() {
     document.getElementById('produto-preco').textContent = formatarPreco(produto.preco);
     document.getElementById('produto-descricao').textContent = produto.descricao || descricaoPadrao;
 
+    montarMiniaturas(imagem);
     atualizarTotal();
+}
+
+// Se o produto tem uma segunda foto (a calça), cria miniaturas pra alternar entre as duas
+function montarMiniaturas(imagemPrincipal) {
+    if (!produto.imagem2) { return; }
+
+    const area = document.getElementById('produto-miniaturas');
+    const fotos = [
+        { src: produto.imagem, alt: produto.alt },
+        { src: produto.imagem2, alt: produto.alt2 }
+    ];
+
+    fotos.forEach(function (foto) {
+        const botao = document.createElement('button');
+        botao.type = 'button';
+        botao.className = 'miniatura';
+        botao.innerHTML = `<img src="${foto.src}" alt="${foto.alt}">`;
+
+        botao.addEventListener('click', function () {
+            imagemPrincipal.src = foto.src;
+            imagemPrincipal.alt = foto.alt;
+        });
+
+        area.appendChild(botao);
+    });
 }
 
 function mostrarNaoEncontrado() {

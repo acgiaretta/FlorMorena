@@ -19,6 +19,36 @@
     margin-top: 1rem;
 }
 
+.miniaturas {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.miniaturas .miniatura {
+    width: 72px;
+    height: 72px;
+    padding: 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background: none;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.miniaturas .miniatura:hover,
+.miniaturas .miniatura:focus-visible {
+    border-color: #24D17A;
+}
+
+.miniaturas .miniatura img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
 @media (max-width: 768px) {
 
 }
