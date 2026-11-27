@@ -11,20 +11,11 @@
     color: #555;
 }
 
-.compra-container {
-    max-width: 1100px;
-    margin: 30px auto;
-    padding: 20px;
-    display: flex;
-    gap: 40px;
-}
-
 .resumo-pedido,
 .dados-compra {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    flex: 1;
     box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
@@ -33,63 +24,12 @@
     border-radius: 10px;
 }
 
-.resumo-pedido h2,
-.dados-compra h2 {
-    color: #176D5A;
-}
-
 .total {
     color: #9C2576;
     font-weight: bold;
     font-size: 20px;
 }
 
-label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="tel"] {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border-radius: 6px;
-    border: 1px solid #ccc;
-    box-sizing: border-box;
-}
-
-.pagamento {
-    margin-top: 10px;
-}
-
-.pagamento label {
-    font-weight: normal;
-    margin-top: 10px;
-}
-
-.botao-finalizar {
-    display: inline-block;
-    margin-top: 25px;
-    background: #24D17A;
-    color: white;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 6px;
-    font-weight: bold;
-    border: none;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.botao-finalizar:hover {
-    background: #1aa964;
-}
-
 @media (max-width: 768px) {
-    .compra-container {
-        flex-direction: column;
-    }
+    
 }

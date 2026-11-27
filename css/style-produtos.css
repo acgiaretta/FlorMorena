@@ -31,19 +31,12 @@
     font-size: 28px;
 }
 
-.lista-conjuntos,
-.lista-tops {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    width: 100%;
-}
-
 .produto {
     display: flex;
     flex-direction: column;
-    width: 260px;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
     padding: 12px;
     background: #fff;
     border: 1px solid #eee;
@@ -101,21 +94,6 @@
     padding: 0 6px;
 }
 
-.botao-produto {
-    display: inline-block;
-    background: #24D17A;
-    color: #fff;
-    padding: 10px 15px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.botao-produto:hover {
-    background: #1aa964;
-}
-
 @media (max-width: 768px) {
 
     .banner-produtos h1 {
@@ -129,17 +107,6 @@
     .conjuntos-container,
     .tops-container {
         padding: 0 15px;
-    }
-
-    .lista-conjuntos,
-    .lista-tops {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .produto {
-        width: 100%;
-        max-width: 320px;
     }
 
 }

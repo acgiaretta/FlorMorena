@@ -1,94 +1,111 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flor Morena</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <!-- Cabeçalho -->
     <header>
-    <nav class="navbar navbar-expand-md">
-        <div class="container-fluid px-4 px-lg-5">
-            <a class="navbar-brand" href="index.html">
-                <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
-            </a>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
+                </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a></li>
-                    <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
-                </ul>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
-</header>
+        </nav>
+    </header>
 
     <!-- Seção principal -->
-    <section class="banner">
-        <div class="texto-banner">
-            <h1>Moda Fitness com Estilo</h1>
-            <p>Peças confortáveis e modernas para treinos e dia a dia.</p>
-            <a class="botao-principal" href="produtos.html">Ver Produtos</a>
+    <section class="banner container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6 texto-banner text-center text-md-start">
+                <h1>Moda Fitness com Estilo</h1>
+                <p>Peças confortáveis e modernas para treinos e dia a dia.</p>
+                <a class="btn btn-flor" href="produtos.html">Ver Produtos</a>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="assets/alongamento.jpg" class="img-banner img-fluid" alt="(mantenha o alt que você escreveu)">
+            </div>
         </div>
-
-        <img src="assets/alongamento.jpg" class="img-banner" alt="Modelo fitness">
-    </section>
-    <section class="faixa">
-        <p>Treine com estilo - descubra a nova coleção!</p>
     </section>
 
     <!--Diferenciais-->
-    <section class="diferenciais">
-        <div class="item">
-            <h3>Conforto</h3>
-            <p>Tecidos leves e modelagem pensada para movimento.</p>
+    <section class="diferenciais container my-5">
+        <div class="row g-4 justify-content-center text-center">
+            <div class="col-12 col-md-4">
+                <div class="item h-100">
+                    <h3>Conforto</h3>
+                    <p>Tecidos leves e modelagem pensada para movimento.</p>
+                </div>
             </div>
-
-        <div class="item">
-            <h3>Modernidade</h3>
-            <p>Estampas e cortes que acompanham as tendências.</p>
-        </div>    
-        
-        <div class="item">
-            <h3>Durabilidade</h3>
-            <p>Materiais resistentes para usar todo dia.</p>
+            <div class="col-12 col-md-4">
+                <div class="item h-100">
+                    <h3>Modernidade</h3>
+                    <p>Estampas e cortes que acompanham as tendências.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="item h-100">
+                    <h3>Durabilidade</h3>
+                    <p>Materiais resistentes para usar todo dia.</p>
+                </div>
+            </div>
         </div>
     </section>
 
     <!--Vitrine-->
     <section class="vitrine">
-        <h2 class="vitrine-titulo">Destaques</h2>
-        <div class="vitrine-container">
+        <div class="container">
+            <h2 class="vitrine-titulo">Destaques</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+                <div class="col">
+                    <div class="produto-card h-100">
+                        <img src="assets/conjunto-branco.jpg" alt="Produto 1">
+                        <h4>Corta-Vento Branco: Leveza e Clean</h4>
+                        <p class="preco">R$ 429,90</p>
+                    </div>
+                </div>
 
-            <div class="produto-card"> <!--Produto 1-->
-                <img src="assets/conjunto-branco.jpg" alt="Produto 1">
-                <h4>Corta-Vento Branco: Leveza e Clean</h4>
-                <p class="preco">R$ 429,90</p>
-            </div>
-            
-            <div class="produto-card"> <!--Produto 2-->
-                <img src="assets/conjunto-vermelho.jpg" alt="Produto 2">
-                <h4>Coral Vibrante: Cor e Conforto</h4>
-                <p class="preco">R$ 390,00</p>
-            </div>
+                <div class="col">
+                    <div class="produto-card h-100">
+                        <img src="assets/conjunto-vermelho.jpg" alt="Produto 2">
+                        <h4>Coral Vibrante: Cor e Conforto</h4>
+                        <p class="preco">R$ 390,00</p>
+                    </div>
+                </div>
 
-            <div class="produto-card"> <!--Produto 3-->
-                <img src="assets/conjunto-azul.jpg" alt="Produto 3">
-                <h4>Azul Royal: Energia e Destaque</h4>
-                <p class="preco">R$ 390,00</p>
-            </div>
+                <div class="col">
+                    <div class="produto-card h-100">
+                        <img src="assets/conjunto-azul.jpg" alt="Produto 3">
+                        <h4>Azul Royal: Energia e Destaque</h4>
+                        <p class="preco">R$ 390,00</p>
+                    </div>
+                </div>
 
+            </div>
         </div>
     </section>
 
@@ -108,6 +125,10 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/voltar-topo.js"></script>
 </body>
+
 </html>

@@ -71,6 +71,67 @@ footer {
     height: 35px;
 }
 
+.voltar-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #24D17A;
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    opacity: 0; /*fica escondido*/
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s, background 0.3s;
+    z-index: 1000;
+}
+
+.voltar-topo.visivel {
+    opacity: 1;
+    visibility: visible;
+}
+
+.voltar-topo:hover {
+    background: #1aa964;
+}
+
+/*botão padrão da marca (variáveis do .btn do bootstrap)*/
+.btn-flor {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #24D17A;
+    --bs-btn-border-color: #24D17A;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #1aa964;
+    --bs-btn-hover-border-color: #1aa964;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #1aa964;
+    --bs-btn-active-border-color: #1aa964;
+    --bs-btn-focus-shadow-rgb: 36, 209, 122;
+    --bs-btn-padding-x: 1.5rem;
+    --bs-btn-padding-y: 0.65rem;
+    --bs-btn-border-radius: 6px;
+    font-weight: bold;
+}
+
+/* ----- Formulários ----- */
+.form-label {
+    color: #176D5A;
+    font-weight: bold;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #24D17A;
+    box-shadow: 0 0 0 0.25rem rgba(36, 209, 122, 0.25);
+}
+
 /*Celular e tablet*/
 @media (max-width: 768px) {
 
@@ -79,9 +140,4 @@ footer {
         text-align: center;
         gap: 10px;
     }
-}
-
-/*TEMPORÁRIO*/
-a[class*="botao-"]:hover {
-    color: #fff;
 }

@@ -25,52 +25,6 @@
     box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
-label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
-    color: #176D5A;
-}
-
-input,
-textarea {
-    width: 100%;
-    padding: 12px;
-    margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    box-sizing: border-box;
-    font-size: 15px;
-}
-
-textarea {
-    min-height: 120px;
-    resize: vertical; /*deixa aumentar o campo se precisar digitar muito*/
-}
-
-input:focus,
-textarea:focus {
-    outline: none; /*vai dar foco aonde escreve*/
-    border-color: #24D17A;
-}
-
-button {
-    margin-top: 20px;
-    padding: 12px 24px;
-    border: none;
-    background: #24D17A;
-    color: white;
-    font-size: 16px;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: #1aa964;
-}
-
 .mapa-container {
     display: flex;
     flex-direction: column;

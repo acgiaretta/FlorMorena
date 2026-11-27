@@ -1,67 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detalhes do Produto | Flor Morena</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/style-detalhes.css">
 </head>
+
 <body>
     <header>
-    <nav class="navbar navbar-expand-md">
-        <div class="container-fluid px-4 px-lg-5">
-            <a class="navbar-brand" href="index.html">
-                <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
-            </a>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/logotipomenor.png" alt="Logo Flor Morena" class="logo">
+                </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="produtos.html">Produtos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
-                </ul>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
-</header>
+        </nav>
+    </header>
 
-    <section class="produto-detalhe">
-        <div class="produto-imagem">
-            <img src="assets/conjunto-azul.jpg" alt="Conjunto-Azul Royal">
-        </div>
-        <div class="produto-info">
-            <h1>Azul Royal: Energia e Destaque</h1>
-            <p class="preco">R$ 390,00</p>
-            <p class="descricao">
-                Conjunto fitness confeccionado com tecido confortável,
-                ideal para treinos, caminhadas e uso diário.
-            </p>
-            <label>Cor disponível:</label>
-            <div class="cores">
-                <span class="azul"></span>
-                <span class="preto"></span>
-                <span class="vermelho"></span>
+    <section class="produto-detalhe container my-5">
+        <div class="row g-5 align-items-start">
+            <div class="col-md-6 produto-imagem">
+                <img src="assets/conjunto-azul.jpg" class="img-fluid" alt="Conjunto Azul Royal">
             </div>
-            <label>Tamanho:</label>
-            <select>
-                <option>P</option>
-                <option>M</option>
-                <option>G</option>
-                <option>GG</option>
-            </select>
-            <label>Quantidade:</label>
-            <input type="number" value="1" min="1">
-            <a href="comprar.html" class="botao-comprar">
-                Comprar Agora
-            </a>
+            <div class="col-md-6 produto-info">
+                <h1>Azul Royal: Energia e Destaque</h1>
+                <p class="preco">R$ 390,00</p>
+                <p class="descricao">
+                    Conjunto fitness confeccionado com tecido confortável,
+                    ideal para treinos, caminhadas e uso diário.
+                </p>
+
+                <p class="form-label mb-1">Cor disponível:</p>
+                <div class="cores mb-3">
+                    <span class="azul"></span>
+                    <span class="preto"></span>
+                    <span class="vermelho"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label for="tamanho" class="form-label">Tamanho:</label>
+                    <select class="form-select" id="tamanho">
+                        <option>P</option>
+                        <option>M</option>
+                        <option>G</option>
+                        <option>GG</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="quantidade" class="form-label">Quantidade:</label>
+                    <input type="number" class="form-control" id="quantidade" value="1" min="1">
+                </div>
+
+                <a href="comprar.html" class="btn btn-flor">Comprar Agora</a>
+            </div>
         </div>
     </section>
 
@@ -80,6 +92,9 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
