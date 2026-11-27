@@ -74,8 +74,45 @@
     display: none;
 }
 
-.produto.has-back:hover .produto-img img.back {
+/* Segunda foto (calça) visível quando o card está com a classe mostrar-back */
+.produto.has-back.mostrar-back .produto-img img.back {
     display: block;
+}
+
+/* A foto inteira é clicável nos cards de top e calça */
+.produto.has-back .produto-img {
+    cursor: pointer;
+}
+
+/* Seta sobre a foto */
+.seta-foto {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    padding: 0 0 4px 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(23, 109, 90, 0.85);
+    color: #fff;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 2;
+    transition: background 0.3s;
+}
+
+.seta-foto:hover {
+    background: #176D5A;
+}
+
+/* Quando a calça está aparecendo, a seta vai pra esquerda e se espelha (‹) */
+.produto.mostrar-back .seta-foto {
+    right: auto;
+    left: 8px;
+    transform: translateY(-50%) scaleX(-1);
 }
 
 .produto h3 {
