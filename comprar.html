@@ -42,21 +42,18 @@
     </section>
 
     <section class="compra-container container my-5">
-        <div class="row g-4">
+        <div class="row g-4" id="area-compra">
             <div class="col-lg-6">
                 <div class="resumo-pedido h-100">
                     <h2>Resumo do Pedido</h2>
-                    <img src="assets/conjunto-azul.jpg" alt="Produto">
-                    <h3>Azul Royal: Energia e Destaque</h3>
-                    <p>Preço: R$ 390,00</p>
-                    <p>Quantidade: 1</p>
-                    <p class="total">Total: R$ 390,00</p>
+                    <div id="itens-carrinho"></div>
+                    <p class="total">Total: <span id="total-pedido"></span></p>
                 </div>
             </div>
             <div class="col-lg-6">
                 <div class="dados-compra h-100">
                     <h2>Dados do Cliente</h2>
-                    <form>
+                    <form id="form-compra">
                         <div class="mb-3">
                             <label for="nome-completo" class="form-label">Nome Completo</label>
                             <input type="text" class="form-control" id="nome-completo" name="nome"
@@ -128,7 +125,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+    <script src="js/dados.js"></script>
     <script src="js/carrinho.js"></script>
+    <script src="js/comprar.js"></script>
 </body>
 
 </html>
