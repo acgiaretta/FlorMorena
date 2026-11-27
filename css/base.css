@@ -120,6 +120,22 @@ footer {
     font-weight: bold;
 }
 
+.btn-flor-contorno {
+    --bs-btn-color: #176D5A;
+    --bs-btn-border-color: #176D5A;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #176D5A;
+    --bs-btn-hover-border-color: #176D5A;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #176D5A;
+    --bs-btn-active-border-color: #176D5A;
+    --bs-btn-focus-shadow-rgb: 23, 109, 90;
+    --bs-btn-padding-x: 1.5rem;
+    --bs-btn-padding-y: 0.65rem;
+    --bs-btn-border-radius: 6px;
+    font-weight: bold;
+}
+
 /* ----- Formulários ----- */
 .form-label {
     color: #176D5A;

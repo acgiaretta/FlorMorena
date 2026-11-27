@@ -56,6 +56,7 @@ function mostrarNaoEncontrado() {
 if (produto) {
     montarDetalhe();
     document.getElementById('quantidade').addEventListener('input', atualizarTotal);
+    configurarBotoes();
 } else {
     mostrarNaoEncontrado();
 }
@@ -69,4 +70,35 @@ function lerQuantidade() {
 // Preço do produto x quantidade escolhida
 function atualizarTotal() {
     document.getElementById('produto-total').textContent = formatarPreco(produto.preco * lerQuantidade());
+}
+
+// Guarda no carrinho o produto, com o tamanho e a quantidade escolhidos
+function adicionarEscolhaAoCarrinho() {
+    const tamanho = document.getElementById('tamanho').value;
+    adicionarAoCarrinho(produto.id, tamanho, lerQuantidade());
+}
+
+// Mostra o aviso por 4 segundos
+let temporizadorAviso;
+
+function mostrarAviso() {
+    const aviso = document.getElementById('aviso-carrinho');
+    aviso.hidden = false;
+
+    clearTimeout(temporizadorAviso);
+    temporizadorAviso = setTimeout(function () {
+        aviso.hidden = true;
+    }, 4000);
+}
+
+function configurarBotoes() {
+    document.getElementById('btn-adicionar').addEventListener('click', function () {
+        adicionarEscolhaAoCarrinho();
+        mostrarAviso();
+    });
+
+    document.getElementById('btn-comprar-agora').addEventListener('click', function () {
+        adicionarEscolhaAoCarrinho();
+        window.location.href = 'comprar.html';
+    });
 }

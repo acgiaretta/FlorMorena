@@ -64,7 +64,14 @@
                     <input type="number" class="form-control" id="quantidade" value="1" min="1" max="99">
                 </div>
                 <p class="total-item">Total: <strong id="produto-total"></strong></p>
-                <a href="comprar.html" class="btn btn-flor">Comprar Agora</a>
+                <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn btn-flor" id="btn-adicionar">Adicionar ao Carrinho</button>
+                    <button type="button" class="btn btn-flor-contorno" id="btn-comprar-agora">Comprar Agora</button>
+                </div>
+
+                <div id="aviso-carrinho" class="alert alert-success mt-3" role="status" hidden>
+                    Produto adicionado ao carrinho! <a href="comprar.html" class="alert-link">Ver carrinho</a>
+                </div>
             </div>
         </div>
     </section>
