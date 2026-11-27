@@ -14,6 +14,8 @@ function montarDetalhe() {
     document.getElementById('produto-nome').textContent = produto.nome;
     document.getElementById('produto-preco').textContent = formatarPreco(produto.preco);
     document.getElementById('produto-descricao').textContent = produto.descricao || descricaoPadrao;
+
+    atualizarTotal();
 }
 
 function mostrarNaoEncontrado() {
@@ -27,6 +29,18 @@ function mostrarNaoEncontrado() {
 
 if (produto) {
     montarDetalhe();
+    document.getElementById('quantidade').addEventListener('input', atualizarTotal);
 } else {
     mostrarNaoEncontrado();
+}
+
+// Lê a quantidade digitada; se estiver vazia, zero ou negativa, considera 1
+function lerQuantidade() {
+    const quantidade = parseInt(document.getElementById('quantidade').value, 10);
+    return quantidade >= 1 ? quantidade : 1;
+}
+
+// Preço do produto x quantidade escolhida
+function atualizarTotal() {
+    document.getElementById('produto-total').textContent = formatarPreco(produto.preco * lerQuantidade());
 }
