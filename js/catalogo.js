@@ -19,10 +19,31 @@ function criarCardConjunto(produto) {
         </div>`;
 }
 
-// Pega só os conjuntos, transforma cada um em HTML e coloca na página
+// agr com a segunda imagem (calça) e a seta pra alternar
+function criarCardTopCalca(produto) {
+    return `
+        <div class="col">
+            <div class="produto has-back">
+                <div class="produto-img">
+                    <img class="front" src="${produto.imagem}" alt="${produto.alt}">
+                    <img class="back" src="${produto.imagem2}" alt="${produto.alt2}">
+                    <button type="button" class="seta-foto" aria-label="Ver foto da calça">&rsaquo;</button>
+                </div>
+                <h3>${produto.nome}</h3>
+                <p class="preco">${formatarPreco(produto.preco)}</p>
+                <a href="detalhes-produto.html?id=${produto.id}" class="btn btn-flor">Ver Detalhes</a>
+            </div>
+        </div>`;
+}
+
 listaConjuntos.innerHTML = produtos
     .filter(function (produto) { return produto.categoria === 'conjunto'; })
     .map(criarCardConjunto)
+    .join('');
+
+listaTops.innerHTML = produtos
+    .filter(function (produto) { return produto.categoria === 'topcalca'; })
+    .map(criarCardTopCalca)
     .join('');
 
 // ----- Troca de foto (top <-> calça): clicar na foto ou na seta -----

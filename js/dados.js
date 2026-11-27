@@ -1,5 +1,6 @@
 // Catálogo único de produtos.
 
+const descricaoPadrao = 'Conjunto fitness confeccionado com tecido confortável, ideal para treinos, caminhadas e uso diário.';
 const produtos = [
     // ----- Conjuntos -----
     { id: 1, categoria: 'conjunto', nome: 'Navy Geometric: Treino e Estilo', preco: 316.00,
@@ -35,4 +36,11 @@ const produtos = [
 // Transforma 316 em "R$ 316,00"
 function formatarPreco(valor) {
     return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+
+// Procura um produto pelo id (devolve undefined se não existir)
+function buscarProduto(id) {
+    return produtos.find(function (produto) {
+        return produto.id === id;
+    });
 }

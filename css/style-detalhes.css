@@ -13,31 +13,6 @@
     line-height: 1.6;
 }
 
-.cores {
-    margin-top: 10px;
-}
-
-.cores span {
-    width: 25px;
-    height: 25px;
-    display: inline-block;
-    border-radius: 50%; /*transforma em um círculo*/
-    margin-right: 10px;
-    border: 2px solid #ddd;
-}
-
-.azul {
-    background: royalblue;
-}
-
-.preto {
-    background: black;
-}
-
-.vermelho {
-    background: crimson;
-}
-
 @media (max-width: 768px) {
 
 }
