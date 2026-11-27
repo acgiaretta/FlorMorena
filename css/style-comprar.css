@@ -59,6 +59,18 @@
     white-space: nowrap;
 }
 
+.item-carrinho-controles {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.item-carrinho-qtd {
+    min-width: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
 .total {
     margin-top: 16px;
 }

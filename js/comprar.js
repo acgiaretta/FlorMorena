@@ -27,13 +27,21 @@ function renderizarCarrinho() {
         total += subtotal;
 
         html += `
-            <div class="item-carrinho">
+            <div class="item-carrinho" data-id="${item.id}" data-tamanho="${item.tamanho}">
                 <img src="${produto.imagem}" alt="${produto.alt}" class="item-carrinho-img">
                 <div class="item-carrinho-info">
                     <h3>${produto.nome}</h3>
                     <p class="item-carrinho-detalhe">
-                        Tamanho ${item.tamanho} · ${formatarPreco(produto.preco)} cada · Qtd: ${item.quantidade}
+                        Tamanho ${item.tamanho} · ${formatarPreco(produto.preco)} cada
                     </p>
+                    <div class="item-carrinho-controles">
+                        <button type="button" class="btn btn-sm btn-outline-secondary" data-acao="diminuir"
+                            aria-label="Diminuir quantidade" ${item.quantidade === 1 ? 'disabled' : ''}>−</button>
+                        <span class="item-carrinho-qtd">${item.quantidade}</span>
+                        <button type="button" class="btn btn-sm btn-outline-secondary" data-acao="aumentar"
+                            aria-label="Aumentar quantidade">+</button>
+                        <button type="button" class="btn btn-sm btn-link text-danger" data-acao="remover">Remover</button>
+                    </div>
                 </div>
                 <p class="item-carrinho-subtotal">${formatarPreco(subtotal)}</p>
             </div>`;
@@ -47,5 +55,22 @@ function renderizarCarrinho() {
     listaItens.innerHTML = html;
     campoTotal.textContent = formatarPreco(total);
 }
+
+// Cliques nos botões −, + e Remover.
+listaItens.addEventListener('click', function (evento) {
+    const botao = evento.target.closest('button[data-acao]');
+    if (!botao) { return; }
+
+    const linha = botao.closest('.item-carrinho');
+    const id = Number(linha.dataset.id);
+    const tamanho = linha.dataset.tamanho;
+    const acao = botao.dataset.acao;
+
+    if (acao === 'aumentar') { alterarQuantidade(id, tamanho, 1); }
+    if (acao === 'diminuir') { alterarQuantidade(id, tamanho, -1); }
+    if (acao === 'remover') { removerDoCarrinho(id, tamanho); }
+
+    renderizarCarrinho(); // redesenha a lista com os valores novos
+});
 
 renderizarCarrinho();
