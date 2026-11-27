@@ -132,8 +132,48 @@ footer {
     box-shadow: 0 0 0 0.25rem rgba(36, 209, 122, 0.25);
 }
 
+/* ----- Ícone do carrinho no menu ----- */
+.carrinho-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;      /* no celular, empurra o carrinho para o lado do hambúrguer */
+    margin-right: 0.75rem;
+    padding: 0.5rem;
+    color: #176D5A;
+    transition: color 0.3s;
+}
+
+.carrinho-link:hover,
+.carrinho-link.active {
+    color: #24D17A;
+}
+
+/* Bolinha com o número */
+.carrinho-contador {
+    position: absolute;
+    top: 0;
+    right: -2px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: #9C2576;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 18px;
+    text-align: center;
+}
+
 /*Celular e tablet*/
 @media (max-width: 768px) {
+
+    .carrinho-link {
+        order: 3;
+        margin-left: 1rem;
+        margin-right: 0;
+    }
 
     .footer-container {
         flex-direction: column;
