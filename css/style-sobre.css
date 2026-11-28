@@ -1,21 +1,3 @@
-.banner-sobre {
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.banner-sobre h1 {
-    color: #176D5A;
-    font-size: 36px;
-    margin-bottom: 10px;
-}
-
-.banner-sobre p {
-    color: #555;
-    font-size: 18px;
-    max-width: 700px;
-    margin: 0 auto;
-}
-
 .sobre-texto {
     text-align: justify;
 }
@@ -94,14 +76,6 @@
 }
 
 @media (max-width: 768px) {
-
-    .banner-sobre h1 {
-        font-size: 28px;
-    }
-
-    .banner-sobre p {
-        font-size: 16px;
-    }
 
     .sobre-imagem img {
         max-width: 320px;

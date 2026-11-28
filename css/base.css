@@ -268,6 +268,41 @@ footer {
     font-size: 14px;
 }
 
+/* ----- Faixa de título das páginas internas ----- */
+.banner-produtos,
+.banner-sobre,
+.banner-contato,
+.banner-compra {
+    padding: 56px 20px 48px;
+    text-align: center;
+    background: var(--cor-rosa-suave);
+}
+
+.banner-produtos h1,
+.banner-sobre h1,
+.banner-contato h1,
+.banner-compra h1 {
+    margin-bottom: 12px;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    color: var(--cor-verde);
+}
+
+.banner-produtos p,
+.banner-sobre p,
+.banner-contato p,
+.banner-compra p {
+    max-width: 640px;
+    margin: 0 auto;
+    font-size: 18px;
+    color: var(--cor-texto-suave);
+}
+
+/* ----- Formulários: botões de escolha em verde da marca ----- */
+.form-check-input:checked {
+    background-color: var(--cor-verde);
+    border-color: var(--cor-verde);
+}
+
 /*Celular e tablet*/
 @media (max-width: 768px) {
 

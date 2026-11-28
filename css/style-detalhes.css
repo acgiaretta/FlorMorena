@@ -1,22 +1,28 @@
+.produto-imagem img {
+    width: 100%;
+    border-radius: 20px;
+}
+
 .produto-info h1 {
-    color: #176D5A;
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    color: var(--cor-texto);
 }
 
 .preco {
-    color: #9C2576;
     font-size: 28px;
-    font-weight: bold;
+    font-weight: 700;
+    color: var(--cor-magenta);
 }
 
 .descricao {
-    color: #444;
-    line-height: 1.6;
+    line-height: 1.7;
+    color: var(--cor-texto-suave);
 }
 
 .total-item {
-    color: #176D5A;
-    font-size: 1.1rem;
     margin-top: 1rem;
+    font-size: 1.1rem;
+    color: var(--cor-verde);
 }
 
 .miniaturas {
@@ -29,8 +35,8 @@
     width: 72px;
     height: 72px;
     padding: 0;
-    border: 2px solid #ddd;
-    border-radius: 8px;
+    border: 2px solid var(--cor-linha);
+    border-radius: 12px;
     background: none;
     overflow: hidden;
     cursor: pointer;
@@ -38,7 +44,7 @@
 
 .miniaturas .miniatura:hover,
 .miniaturas .miniatura:focus-visible {
-    border-color: #24D17A;
+    border-color: var(--cor-verde);
 }
 
 .miniaturas .miniatura img {
@@ -47,8 +53,4 @@
     height: 100%;
     object-fit: cover;
     border-radius: 0;
-}
-
-@media (max-width: 768px) {
-
 }
