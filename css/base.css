@@ -65,38 +65,6 @@ header {
     display: block;
 }
 
-/*Rodapé*/
-footer {
-    background-color: #176D5A;
-    padding: 12px 0;
-    color: white;
-    margin-top: 40px;
-}
-
-.footer-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-.footer-centro p {
-    font-size: 14px;
-    margin: 0;
-}
-
-.footer-direita {
-    display: flex;
-    gap: 15px;
-}
-
-.footer-direita img {
-    width: 35px;
-    height: 35px;
-}
-
 .voltar-topo {
     position: fixed;
     right: 20px;
@@ -132,14 +100,14 @@ footer {
 /* ----- Botão principal ----- */
 .btn-flor {
     --bs-btn-color: #fff;
-    --bs-btn-bg: var(--cor-magenta);
-    --bs-btn-border-color: var(--cor-magenta);
+    --bs-btn-bg: var(--cor-verde-claro);
+    --bs-btn-border-color: var(--cor-verde-claro);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: var(--cor-magenta-escuro);
-    --bs-btn-hover-border-color: var(--cor-magenta-escuro);
+    --bs-btn-hover-bg: var(--cor-verde);
+    --bs-btn-hover-border-color: var(--cor-verde);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: var(--cor-magenta-escuro);
-    --bs-btn-active-border-color: var(--cor-magenta-escuro);
+    --bs-btn-active-bg: var(--cor-verde);
+    --bs-btn-active-border-color: var(--cor-verde);
     --bs-btn-focus-shadow-rgb: 156, 37, 118;
     --bs-btn-padding-x: 1.75rem;
     --bs-btn-padding-y: 0.7rem;
@@ -211,6 +179,75 @@ footer {
     text-align: center;
 }
 
+/* ----- Rodapé ----- */
+footer {
+    margin-top: 64px;
+    background: var(--cor-verde);
+    color: #fff;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 20px 32px;
+}
+
+.footer-logo {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: 30px;
+}
+
+.footer-marca p {
+    max-width: 340px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #E3F3EC;
+}
+
+.footer-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-titulo {
+    margin: 0 0 6px;
+    font-family: var(--fonte-texto);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #E3F3EC;
+}
+
+.footer-coluna a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-coluna a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 20px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 14px;
+    color: #E3F3EC;
+}
+
 /*Celular e tablet*/
 @media (max-width: 768px) {
 
@@ -221,8 +258,8 @@ footer {
     }
 
     .footer-container {
-        flex-direction: column;
-        text-align: center;
-        gap: 10px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 40px;
     }
 }
