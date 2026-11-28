@@ -1,8 +1,29 @@
+/* ----- Identidade visual (tokens) ----- */
+:root {
+    --cor-fundo: #FBF8F6;
+    --cor-rosa-suave: #FBF0F5;
+    --cor-verde: #176D5A;
+    --cor-verde-claro: #24D17A;
+    --cor-magenta: #9C2576;
+    --cor-magenta-escuro: #7E1D5E;
+    --cor-texto: #1E2B27;
+    --cor-texto-suave: #4A5A55;
+
+    --fonte-titulo: 'Playfair Display', Georgia, serif;
+    --fonte-texto: 'DM Sans', Arial, Helvetica, sans-serif;
+}
+
 body {
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #FBF8F6;
+    font-family: var(--fonte-texto);
+    color: var(--cor-texto);
+    background: var(--cor-fundo);
     padding-top: 82px; /* altura do cabeçalho fixo (logo 56px + espaçamentos do navbar) */
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--fonte-titulo);
+    font-weight: 500;
 }
 
 /* ----- Cabeçalho ----- */
@@ -102,38 +123,39 @@ footer {
     background: #1aa964;
 }
 
-/*botão padrão da marca (variáveis do .btn do bootstrap)*/
+/* ----- Botão principal ----- */
 .btn-flor {
     --bs-btn-color: #fff;
-    --bs-btn-bg: #24D17A;
-    --bs-btn-border-color: #24D17A;
+    --bs-btn-bg: var(--cor-magenta);
+    --bs-btn-border-color: var(--cor-magenta);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #1aa964;
-    --bs-btn-hover-border-color: #1aa964;
+    --bs-btn-hover-bg: var(--cor-magenta-escuro);
+    --bs-btn-hover-border-color: var(--cor-magenta-escuro);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: #1aa964;
-    --bs-btn-active-border-color: #1aa964;
-    --bs-btn-focus-shadow-rgb: 36, 209, 122;
-    --bs-btn-padding-x: 1.5rem;
-    --bs-btn-padding-y: 0.65rem;
-    --bs-btn-border-radius: 6px;
-    font-weight: bold;
+    --bs-btn-active-bg: var(--cor-magenta-escuro);
+    --bs-btn-active-border-color: var(--cor-magenta-escuro);
+    --bs-btn-focus-shadow-rgb: 156, 37, 118;
+    --bs-btn-padding-x: 1.75rem;
+    --bs-btn-padding-y: 0.7rem;
+    --bs-btn-border-radius: 999px;
+    font-weight: 600;
 }
 
+/* ----- Botão secundário ----- */
 .btn-flor-contorno {
-    --bs-btn-color: #176D5A;
-    --bs-btn-border-color: #176D5A;
+    --bs-btn-color: var(--cor-verde);
+    --bs-btn-border-color: var(--cor-verde);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #176D5A;
-    --bs-btn-hover-border-color: #176D5A;
+    --bs-btn-hover-bg: var(--cor-verde);
+    --bs-btn-hover-border-color: var(--cor-verde);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: #176D5A;
-    --bs-btn-active-border-color: #176D5A;
+    --bs-btn-active-bg: var(--cor-verde);
+    --bs-btn-active-border-color: var(--cor-verde);
     --bs-btn-focus-shadow-rgb: 23, 109, 90;
-    --bs-btn-padding-x: 1.5rem;
-    --bs-btn-padding-y: 0.65rem;
-    --bs-btn-border-radius: 6px;
-    font-weight: bold;
+    --bs-btn-padding-x: 1.75rem;
+    --bs-btn-padding-y: 0.7rem;
+    --bs-btn-border-radius: 999px;
+    font-weight: 600;
 }
 
 /* ----- Formulários ----- */
