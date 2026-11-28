@@ -70,6 +70,17 @@ listaItens.addEventListener('click', function (evento) {
     if (acao === 'diminuir') { alterarQuantidade(id, tamanho, -1); }
     if (acao === 'remover') { removerDoCarrinho(id, tamanho); }
 
+    // Finalizar pedido
+    const formulario = document.getElementById('form-compra');
+
+    formulario.addEventListener('submit', function (evento) {
+        evento.preventDefault(); // impede a página de recarregar
+
+        limparCarrinho();
+        mostrarMensagem('Pedido finalizado!',
+            'Agradecemos a sua compra. Seu pedido chegará em breve.');
+    });
+
     renderizarCarrinho(); // redesenha a lista com os valores novos
 });
 
