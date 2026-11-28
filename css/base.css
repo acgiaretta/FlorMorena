@@ -8,6 +8,7 @@
     --cor-magenta-escuro: #7E1D5E;
     --cor-texto: #1E2B27;
     --cor-texto-suave: #4A5A55;
+    --cor-linha: #E8E2DD;
 
     --fonte-titulo: 'Playfair Display', Georgia, serif;
     --fonte-texto: 'DM Sans', Arial, Helvetica, sans-serif;
@@ -18,10 +19,14 @@ body {
     font-family: var(--fonte-texto);
     color: var(--cor-texto);
     background: var(--cor-fundo);
-    padding-top: 82px; /* altura do cabeçalho fixo (logo 56px + espaçamentos do navbar) */
+    padding-top: 82px;
+    /* altura do cabeçalho fixo (logo 56px + espaçamentos do navbar) */
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     font-family: var(--fonte-titulo);
     font-weight: 500;
 }
@@ -32,26 +37,26 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    background: #FBF8F6;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    background: var(--cor-fundo);
+    border-bottom: 1px solid var(--cor-linha);
     z-index: 1000;
 }
 
-/* Cores da marca no navbar do Bootstrap (ele usa variáveis CSS) */
+/* Cores do menu */
 .navbar {
-    --bs-navbar-color: #176D5A;
-    --bs-navbar-hover-color: #24D17A;
-    --bs-navbar-active-color: #24D17A;
+    --bs-navbar-color: var(--cor-verde);
+    --bs-navbar-hover-color: var(--cor-magenta);
+    --bs-navbar-active-color: var(--cor-magenta);
 }
 
 .navbar-nav .nav-link {
-    font-weight: bold;
-    transition: 0.3s;
+    font-weight: 500;
+    transition: color 0.3s, border-color 0.3s;
     border-bottom: 2px solid transparent;
 }
 
 .navbar-nav .nav-link.active {
-    border-bottom-color: #24D17A;
+    border-bottom-color: var(--cor-magenta);
 }
 
 .logo {
@@ -107,8 +112,9 @@ footer {
     font-size: 22px;
     line-height: 1;
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    opacity: 0; /*fica escondido*/
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    /*fica escondido*/
     visibility: hidden;
     transition: opacity 0.3s, visibility 0.3s, background 0.3s;
     z-index: 1000;
@@ -175,16 +181,17 @@ footer {
     position: relative;
     display: inline-flex;
     align-items: center;
-    margin-left: auto;      /* no celular, empurra o carrinho para o lado do hambúrguer */
+    margin-left: auto;
+    /* no celular, empurra o carrinho para o lado do hambúrguer */
     margin-right: 0.75rem;
     padding: 0.5rem;
-    color: #176D5A;
+    color: var(--cor-verde);
     transition: color 0.3s;
 }
 
 .carrinho-link:hover,
 .carrinho-link.active {
-    color: #24D17A;
+    color: var(--cor-magenta);
 }
 
 /* Bolinha com o número */
@@ -196,7 +203,7 @@ footer {
     height: 18px;
     padding: 0 5px;
     border-radius: 9px;
-    background: #9C2576;
+    background: var(--cor-magenta);
     color: #fff;
     font-size: 11px;
     font-weight: bold;
