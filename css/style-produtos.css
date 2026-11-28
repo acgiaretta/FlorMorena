@@ -31,7 +31,7 @@
     color: var(--cor-texto);
 }
 
-/* ----- Card de produto ----- */
+/* ----- Card de produto (catálogo e home) ----- */
 .produto {
     display: flex;
     flex-direction: column;
@@ -49,15 +49,36 @@
 .produto-img {
     position: relative;
     width: 100%;
-    aspect-ratio: 1 / 1; /* quadrada, acompanha a largura do card */
+    aspect-ratio: 1 / 1;
     margin-bottom: 14px;
     border-radius: 20px;
     overflow: hidden;
-    background: #EFE9E4;
+    background: #EFE9E4; /* cor que aparece enquanto a foto carrega */
+}
+
+.produto-img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.produto-img img.back {
+    display: none;
+}
+
+.produto.has-back .produto-img {
+    cursor: pointer;
+}
+
+.produto.has-back.mostrar-back .produto-img img.back {
+    display: block;
 }
 
 .produto h3 {
-    min-height: 48px;         /* nomes de 1 ou 2 linhas ocupam o mesmo espaço e alinham os botões */
+    min-height: 48px;
     margin: 0 0 6px;
     padding: 0 6px;
     font-size: 19px;
@@ -72,31 +93,12 @@
     color: var(--cor-magenta);
 }
 
-.produto-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    top: 0;
-    left: 0;
-    border-radius: 8px;
+.produto .btn {
+    align-self: center;
+    margin-top: auto;
 }
 
-.produto-img img.back {
-    display: none;
-}
-
-/* Segunda foto (calça) visível quando o card está com a classe mostrar-back */
-.produto.has-back.mostrar-back .produto-img img.back {
-    display: block;
-}
-
-/* A foto inteira é clicável nos cards de top e calça */
-.produto.has-back .produto-img {
-    cursor: pointer;
-}
-
-/* Seta sobre a foto */
+/* Seta sobre a foto (tops e calças) */
 .seta-foto {
     position: absolute;
     top: 50%;
@@ -117,10 +119,9 @@
 }
 
 .seta-foto:hover {
-    background: #176D5A;
+    background: var(--cor-verde);
 }
 
-/* Quando a calça está aparecendo, a seta vai pra esquerda e se espelha (‹) */
 .produto.mostrar-back .seta-foto {
     right: auto;
     left: 8px;
