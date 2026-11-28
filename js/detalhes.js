@@ -53,10 +53,23 @@ function mostrarNaoEncontrado() {
         </div>`;
 }
 
+// Botão "Voltar": volta para a página anterior se ela for do nosso site.
+// Se a pessoa abriu o link direto, o próprio link (href) leva para o catálogo.
+function voltarParaPaginaAnterior(evento) {
+    const veioDoMesmoSite = document.referrer !== '' &&
+        new URL(document.referrer).host === window.location.host;
+
+    if (veioDoMesmoSite) {
+        evento.preventDefault(); // cancela a navegação normal do link
+        history.back();          // volta no histórico do navegador
+    }
+}
+
 if (produto) {
     montarDetalhe();
     document.getElementById('quantidade').addEventListener('input', atualizarTotal);
     configurarBotoes();
+    document.getElementById('btn-voltar').addEventListener('click', voltarParaPaginaAnterior);
 } else {
     mostrarNaoEncontrado();
 }
