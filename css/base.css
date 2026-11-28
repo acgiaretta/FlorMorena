@@ -100,14 +100,14 @@ header {
 /* ----- Botão principal ----- */
 .btn-flor {
     --bs-btn-color: #fff;
-    --bs-btn-bg: var(--cor-verde-claro);
-    --bs-btn-border-color: var(--cor-verde-claro);
+    --bs-btn-bg: var(--cor-verde);
+    --bs-btn-border-color: var(--cor-verde);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: var(--cor-verde);
-    --bs-btn-hover-border-color: var(--cor-verde);
+    --bs-btn-hover-bg: var(--cor-verde-claro);
+    --bs-btn-hover-border-color: var(--cor-verde-claro);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: var(--cor-verde);
-    --bs-btn-active-border-color: var(--cor-verde);
+    --bs-btn-active-bg: var(--cor-verde-claro);
+    --bs-btn-active-border-color: var(--cor-verde-claro);
     --bs-btn-focus-shadow-rgb: 156, 37, 118;
     --bs-btn-padding-x: 1.75rem;
     --bs-btn-padding-y: 0.7rem;
@@ -120,11 +120,11 @@ header {
     --bs-btn-color: var(--cor-verde);
     --bs-btn-border-color: var(--cor-verde);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: var(--cor-verde);
-    --bs-btn-hover-border-color: var(--cor-verde);
+    --bs-btn-hover-bg: var(--cor-verde-claro);
+    --bs-btn-hover-border-color: var(--cor-verde-claro);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: var(--cor-verde);
-    --bs-btn-active-border-color: var(--cor-verde);
+    --bs-btn-active-bg: var(--cor-verde-claro);
+    --bs-btn-active-border-color: var(--cor-verde-claro);
     --bs-btn-focus-shadow-rgb: 23, 109, 90;
     --bs-btn-padding-x: 1.75rem;
     --bs-btn-padding-y: 0.7rem;
@@ -188,37 +188,22 @@ footer {
 
 .footer-container {
     display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 40px;
     max-width: 1100px;
     margin: 0 auto;
     padding: 48px 20px 32px;
 }
 
-.footer-logo {
-    display: block;
-    margin-bottom: 8px;
-    font-family: var(--fonte-titulo);
-    font-style: italic;
-    font-size: 30px;
-}
-
-.footer-marca p {
-    max-width: 340px;
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.6;
-    color: #E3F3EC;
-}
-
 .footer-coluna {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 12px;
 }
 
 .footer-titulo {
-    margin: 0 0 6px;
+    margin: 0 0 4px;
     font-family: var(--fonte-texto);
     font-size: 13px;
     font-weight: 600;
@@ -229,7 +214,7 @@ footer {
 
 .footer-coluna a {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
     color: #fff;
     text-decoration: none;
@@ -237,6 +222,11 @@ footer {
 
 .footer-coluna a:hover {
     text-decoration: underline;
+}
+
+.footer-coluna svg {
+    flex-shrink: 0;
+    /* o pino não "amassa" quando o endereço tem duas linhas */
 }
 
 .footer-copy {

@@ -1,26 +1,30 @@
 // Rodapé do site
 
+const ENDERECO = 'Rua Bauru, número 408 — Ribeiro, Lins/SP';
+
 function criarRodape() {
     const ano = new Date().getFullYear();
+
+    // Link que abre o Google Maps já pesquisando o endereço
+    const linkMapa = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(ENDERECO);
 
     const rodape = document.createElement('footer');
     rodape.innerHTML = `
         <div class="footer-container">
-            <div class="footer-marca">
-                <span class="footer-logo">Flor Morena</span>
-                <p>Moda fitness criada para mulheres que valorizam conforto, qualidade e estilo em todos os momentos.</p>
+            <div class="footer-coluna">
+                <h2 class="footer-titulo">Visite a loja</h2>
+                <a href="${linkMapa}" target="_blank" rel="noopener noreferrer" title="Ver no Google Maps">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>${ENDERECO}</span>
+                </a>
             </div>
 
-            <nav class="footer-coluna" aria-label="Navegação do rodapé">
-                <h2 class="footer-titulo">Navegue</h2>
-                <a href="index.html">Início</a>
-                <a href="produtos.html">Produtos</a>
-                <a href="sobre.html">Sobre</a>
-                <a href="contato.html">Contato</a>
-            </nav>
-
             <div class="footer-coluna">
-                <h2 class="footer-titulo">Fale conosco</h2>
+                <h2 class="footer-titulo">Siga e fale conosco</h2>
                 <a href="https://wa.me/5514998982320" target="_blank" rel="noopener noreferrer">
                     <img src="assets/whatsapp.png" alt="" width="28" height="28">
                     WhatsApp
@@ -31,7 +35,7 @@ function criarRodape() {
                 </a>
             </div>
         </div>
-        <p class="footer-copy">© ${ano} Flor Morena — Todos os direitos reservados.</p>`; //vai atualizando sozinho o ano
+        <p class="footer-copy">© ${ano} Flor Morena — Todos os direitos reservados.</p>`; //atualiza o ano sozinho
 
     document.body.appendChild(rodape);
 }
