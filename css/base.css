@@ -24,10 +24,8 @@ body {
     /* altura do cabeçalho fixo (logo 56px + espaçamentos do navbar) */
 }
 
-h1,
-h2,
-h3,
-h4 {
+h1, h2, h3, h4,
+.h1, .h2, .h3, .h4 {
     font-family: var(--fonte-titulo);
     font-weight: 500;
     color: var(--cor-verde);

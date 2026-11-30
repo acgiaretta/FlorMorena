@@ -6,9 +6,15 @@ const campoTotal = document.getElementById('total-pedido');
 
 // Troca toda a área por uma mensagem (carrinho vazio, pedido finalizado...)
 function mostrarMensagem(titulo, texto) {
+    // Com uma mensagem na tela, a faixa "Finalizar Compra" não faz sentido
+    const faixa = document.querySelector('.banner-compra');
+    if (faixa) {
+        faixa.style.display = 'none';
+    }
+
     areaCompra.innerHTML = `
         <div class="col-12 text-center py-5 mensagem-compra">
-            <h2>${titulo}</h2>
+            <h1 class="h2">${titulo}</h1>
             <p>${texto}</p>
             <a href="produtos.html" class="btn btn-flor">Ver Produtos</a>
         </div>`;
