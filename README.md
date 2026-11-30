@@ -24,7 +24,6 @@ A **Flor Morena** é uma loja de roupas física que ainda não possuía presenç
 
 - **"Finalizar pedido" é uma simulação:** não há back-end, então nenhum pedido é enviado;
 - O carrinho fica salvo só no navegador de quem usa;
-- Os dados da loja no rodapé (`js/rodape.js`) devem ser conferidos com a loja.
 
 ---
 
